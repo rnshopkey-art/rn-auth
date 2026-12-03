@@ -40,10 +40,10 @@
       "monitor": false, 
       "note": "flecce" 
     },
-      "fillozoffixelleme": { 
-      "ip": "185.34.101.106", 
+      "pingmanfixelleme": { 
+      "ip": "185.34.101.250", 
       "monitor": false, 
-      "note": "grafen" 
+      "note": "pingman" 
     },
       "angfixelleme": { 
       "ip": "185.34.101.43", 
