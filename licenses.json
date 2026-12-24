@@ -70,6 +70,11 @@
       "monitor": false, 
       "note": "zep" 
     },
+      "satrunfixelleme": { 
+      "ip": "148.135.181.202", 
+      "monitor": false, 
+      "note": "satrun" 
+    },
       "mutifixelleme": { 
       "ip": "185.34.101.44", 
       "monitor": false, 
